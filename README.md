@@ -1,5 +1,5 @@
 ### Hi 👋 
-- 😄 I'm AI researcher, mainly focusing on embodied reasoning, robot learning and manipulation,
+- 😄 I'm AI researcher, mainly focusing on embodied reasoning, robot learning and manipulation.
 - 💬 If you want some coffee chat, contact me in email or LinkedIn.
 
 </br>
