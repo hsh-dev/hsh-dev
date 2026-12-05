@@ -1,7 +1,5 @@
 ### Hi 👋 
-- 😄 I'm machine learning engineer, currently attending Seoul National University.
-- 🤔 I’m interested in recommendation system, generative model and domain generalization. 
-- 😆 I'm also studying about MLops which can help machine learning engineers do better research.
+- 😄 I'm AI researcher, mainly focusing on embodied reasoning, robot learning and manipulation,
 - 💬 If you want some coffee chat, contact me in email or LinkedIn.
 
 </br>
